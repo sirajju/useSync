@@ -10,13 +10,13 @@
     "Syncing",
     "Fetch"
   ],
-  "homepage": "https://github.com/sirajju/use-sync#readme",
+  "homepage": "https://github.com/sirajju/useSync#readme",
   "bugs": {
-    "url": "https://github.com/sirajju/use-sync/issues"
+    "url": "https://github.com/sirajju/useSync/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/sirajju/use-sync.git"
+    "url": "git+https://github.com/sirajju/useSync.git"
   },
   "license": "ISC",
   "author": "Sirajju",
